@@ -22,7 +22,7 @@ const FACE_NAMES = [
 
   "Suprematist Composition",
 
-  "Circle Rhythm",
+  "Sunburst",
 
   "Abstract City",
 
